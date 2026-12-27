@@ -2,6 +2,10 @@
 
 A small focus timer built with plain HTML, CSS and JavaScript.
 
+![Preview of the Pomodoro Timer app](./preview.png)
+
+**Live demo:** [theiliya.github.io/pomodoro-timer](https://theiliya.github.io/pomodoro-timer/)
+
 ## Features
 
 - 25-minute focus sessions and 5-minute breaks
@@ -23,3 +27,7 @@ The beep plays after you click **Start**, because browsers only allow audio afte
 - Updating an SVG ring with `stroke-dashoffset`
 - Switching UI state between focus and break modes
 - Small touches like the Web Audio beep and the live tab title
+
+## License
+
+MIT
