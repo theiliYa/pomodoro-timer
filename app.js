@@ -1,5 +1,5 @@
-const DURATIONS = { focus: 25 * 60, break: 5 * 60 };
-const LABELS = { focus: "Focus session", break: "Short break" };
+const DURATIONS = { focus: 25 * 60, break: 5 * 60, longBreak: 15 * 60 };
+const LABELS = { focus: "Focus session", break: "Short break", longBreak: "Long break" };
 
 const app = document.getElementById("app");
 const timeEl = document.getElementById("time");
@@ -48,8 +48,9 @@ function render() {
   const fraction = Math.min(1, Math.max(0, remaining / total));
   progress.style.strokeDashoffset = String(CIRCUMFERENCE * (1 - fraction));
 
+  const selectedMode = mode === "longBreak" ? "break" : mode;
   modeButtons.forEach((button) => {
-    const active = button.dataset.mode === mode;
+    const active = button.dataset.mode === selectedMode;
     button.classList.toggle("active", active);
     button.setAttribute("aria-selected", String(active));
   });
@@ -101,7 +102,8 @@ function finishSession() {
 
   if (mode === "focus") sessions += 1;
 
-  setMode(mode === "focus" ? "break" : "focus");
+  const nextMode = mode === "focus" ? (sessions % 4 === 0 ? "longBreak" : "break") : "focus";
+  setMode(nextMode);
 }
 
 function tick() {

@@ -35,7 +35,8 @@ body {
   box-shadow: 0 12px 30px rgba(31, 36, 48, 0.08);
 }
 
-.timer-app[data-mode="break"] {
+.timer-app[data-mode="break"],
+.timer-app[data-mode="longBreak"] {
   --accent: #059669;
   --accent-soft: #ecfdf5;
 }
