@@ -83,7 +83,6 @@ function beep() {
     oscillator.stop(ctx.currentTime + 0.6);
     oscillator.onended = () => ctx.close();
   } catch {
-    // Sound is optional; the timer still works without it.
   }
 }
 
