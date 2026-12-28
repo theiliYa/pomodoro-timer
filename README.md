@@ -9,6 +9,7 @@ A small focus timer built with plain HTML, CSS and JavaScript.
 ## Features
 
 - 25-minute focus sessions and 5-minute breaks
+- A 15-minute long break after every 4 completed focus sessions
 - Circular progress ring that counts down
 - Start, pause, resume and reset
 - Completed focus sessions counter
