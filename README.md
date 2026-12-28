@@ -2,8 +2,6 @@
 
 A small focus timer built with plain HTML, CSS and JavaScript.
 
-![Preview of the Pomodoro Timer app](./preview.png)
-
 **Live demo:** [theiliya.github.io/pomodoro-timer](https://theiliya.github.io/pomodoro-timer/)
 
 ## Features
