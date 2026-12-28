@@ -145,4 +145,18 @@ modeButtons.forEach((button) => {
   button.addEventListener("click", () => setMode(button.dataset.mode));
 });
 
+document.addEventListener("keydown", (event) => {
+  if (event.repeat || event.ctrlKey || event.metaKey || event.altKey) return;
+
+  const tag = event.target && event.target.tagName;
+  if (tag === "INPUT" || tag === "TEXTAREA") return;
+
+  if (event.code === "Space") {
+    event.preventDefault();
+    toggleTimer();
+  } else if (event.key.toLowerCase() === "r") {
+    resetTimer();
+  }
+});
+
 render();

@@ -15,6 +15,7 @@ A small focus timer built with plain HTML, CSS and JavaScript.
 - Completed focus sessions counter
 - Short beep when a session ends (uses the Web Audio API, no sound file needed)
 - Accurate timing based on timestamps, so it does not drift when the tab is in the background
+- Keyboard shortcuts: `Space` to start or pause and `R` to reset
 - Updates the browser tab title while the timer is running
 
 ## Run it
